@@ -1,0 +1,11 @@
+com\blog\entities\PostData.class
+com\blog\servlets\AddPostServlet.class
+com\trial\javafsdproject\resources\JakartaEE8Resource.class
+com\trial\javafsdproject\JakartaRestConfiguration.class
+com\blog\servlets\SignUpServlet.class
+com\blog\entities\Helper.class
+com\blog\servlets\LoginServlet.class
+com\blog\entities\Database.class
+com\blog\entities\Message.class
+com\blog\entities\Post.class
+com\blog\entities\User.class
